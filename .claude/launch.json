@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "pasticceria",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "3340"],
+      "port": 3340
+    }
+  ]
+}
