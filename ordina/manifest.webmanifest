@@ -1,0 +1,14 @@
+{
+  "name": "Ordina la tua torta · Pasticceria Checa Bottero",
+  "short_name": "Checa Bottero",
+  "description": "Componi la tua torta su misura e invia la richiesta alla Pasticceria Checa Bottero di Bene Vagienna.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf5ed",
+  "theme_color": "#2e211a",
+  "icons": [
+    { "src": "../assets/logo.png", "sizes": "2400x2400", "type": "image/png", "purpose": "any" }
+  ]
+}
